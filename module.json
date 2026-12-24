@@ -1,0 +1,60 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "rows_written": 38,
+      "semantic_type": "cube",
+      "sha256": "fcd6b9527f9016e3d5a1c8cb2194d9099d1fc65b9a11aa272e1a39fb098f5baf",
+      "source_file": "artefacts/smcubes_artefacts/cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_relationship.csv",
+      "rows_written": 5,
+      "semantic_type": "cube_relationship",
+      "sha256": "5833c9c7611855c5cee727008cbbec1f0401bf2288efed352061cd6530cee52e",
+      "source_file": "artefacts/smcubes_artefacts/cube_relationship.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "rows_written": 577,
+      "semantic_type": "cube_structure_item",
+      "sha256": "703a04dfa85e32b42faa4032b45fdb529a853841682169ddf190d865cff4bc19",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv",
+      "rows_written": 7,
+      "semantic_type": "cube_structure_item_relationship",
+      "sha256": "3abeddaca7c8eee5d2ca54fab180567318b26bba6459c77177641fe4457b209b",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item_relationship.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [],
+    "references": [
+      "freebird.input-extensions.c91",
+      "freebird.reference-definitions.c91"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.input-extensions.c91": "v1.3.0",
+    "freebird.reference-definitions.c91": "v1.3.0"
+  },
+  "description": "C91 additions composed with unchanged FINREP modules.",
+  "module_id": "freebird.intermediate-cubes.c91",
+  "module_type": "reference_output_layer",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.intermediate-cubes.c91"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}

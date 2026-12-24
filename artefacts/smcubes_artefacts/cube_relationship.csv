@@ -1,0 +1,6 @@
+MAINTENANCE_AGENCY_ID,CUBE_RELATIONSHIP_ID,CODE,NAME,DESCRIPTION,CUBE_RELATIONSHIP_TYPE,PRIMARY_CUBE_ID,FOREIGN_CUBE_ID,PRIMARY_CUBE_CARDINALITY,FOREIGN_CUBE_CARDINALITY,PRIMARY_CUBE_MANDATORINESS,FOREIGN_CUBE_MANDATORINESS,IS_IDENTIFYING,PARENT_DISCRIMINATOR,ASSOCIATED_MEMBER_ID,VALID_FROM,VALID_TO
+FREEBIRD,LOCAL_GIRR_PAIR_LEFT_FACTOR,left_factor_id,Left netted factor of the correlation pair,Explicit factor endpoint within the same calculation context,FK,GirrNettedSensitivity,GirrCorrelationPair,1,n,true,false,false,,,,
+FREEBIRD,LOCAL_GIRR_PAIR_RIGHT_FACTOR,right_factor_id,Right netted factor of the correlation pair,Explicit factor endpoint within the same calculation context,FK,GirrNettedSensitivity,GirrCorrelationPair,1,n,true,false,false,,,,
+FREEBIRD,LOCAL_GIRR_SHOCK_OBSERVATION,observation_id,LOCAL_GIRR_SHOCK_OBSERVATION,Explicit scalar row identity relationship.,FK,BirdGirrObservation,GirrShockPoint,1,n,true,false,false,,,,
+FREEBIRD,LOCAL_GIRR_PAIR_LEFT,left_factor_id,LOCAL_GIRR_PAIR_LEFT,Explicit scalar row identity relationship.,FK,GirrNettedSensitivity,GirrCorrelationPair,1,n,true,false,false,,,,
+FREEBIRD,LOCAL_GIRR_PAIR_RIGHT,right_factor_id,LOCAL_GIRR_PAIR_RIGHT,Explicit scalar row identity relationship.,FK,GirrNettedSensitivity,GirrCorrelationPair,1,n,true,false,false,,,,
